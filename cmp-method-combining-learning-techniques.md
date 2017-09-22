@@ -1,3 +1,4 @@
+---
 layout: "post"
 title: "CMP method combining learning techniques"
 date: "2017-09-22 13:44"
